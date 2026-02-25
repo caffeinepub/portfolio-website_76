@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Personal portfolio website with an attractive, creative, and professional landing page. Features animated particle effects, interactive buttons, and navigation to sections: CV, Experience, Hobbies/Activities, Contact, and Socials. Uses a dark theme with cyan/magenta gradient accents, floating particles, glowing effects, and smooth section transitions.",
+  "architectural_notes": [
+    "Single-page HTML/CSS/JS app — sections shown/hidden via JS classList toggling (no routing)",
+    "Particle effect: 50 floating DOM particles injected via JS on load, fixed position behind content",
+    "Dark theme with CSS variables: --color-accent (#00f5ff cyan), --color-accent-2 (#ff00ff magenta), animated gradient background"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract dark cyberpunk background with subtle cyan and magenta circuit-board or data grid patterns, deep navy tones (hero-bg.dim_1920x1080.png)\n- Circular professional avatar placeholder silhouette with cyan glowing outline on dark background (avatar-placeholder.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-implement-a-full-page-animated-particle-system-fixed-to-the-background-viewport-generate-50-small-circular-particles-with-randomized-positions-sizes-2-6px-animation-delays-and-durations-each-particle-should-float-upward-with-a-subtle-opacity-pulse-using-css-keyframe-animations-particles-must-be-non-interactive-pointer-events-none-and-layered-behind-all-content",
+      "title": "Implement a full-page animated particle system fixed to the background viewport. Generate ~50 small circular particles with randomized positions, sizes (2–6px), animation delays, and durations. Each particle should float upward with a subtle opacity pulse using CSS keyframe animations. Particles must be non-interactive (pointer-events: none) and layered behind all content.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-fixed-top-navigation-header-with-a-logo-name-on-the-left-and-nav-links-on-the-right-home-cv-experience-hobbies-contact-socials-nav-links-should-have-an-animated-underline-that-expands-on-hover-scalex-from-0-to-1-the-header-should-use-a-frosted-glass-effect-backdrop-filter-blur-with-a-subtle-glowing-bottom-border-clicking-any-nav-link-switches-the-visible-section-without-a-page-reload",
+      "title": "Build a fixed top navigation header with a logo/name on the left and nav links on the right: Home, CV, Experience, Hobbies, Contact, Socials. Nav links should have an animated underline that expands on hover (scaleX from 0 to 1). The header should use a frosted-glass effect (backdrop-filter blur) with a subtle glowing bottom border. Clicking any nav link switches the visible section without a page reload.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-the-hero-landing-section-as-the-default-visible-view-it-must-include-a-large-animated-gradient-headline-name-or-title-a-subtitle-tagline-and-five-cta-buttons-one-each-for-cv-experience-hobbies-contact-and-socials-buttons-must-have-a-shine-sweep-animation-on-hover-a-light-gradient-passing-left-to-right-lift-with-scale-and-translatey-on-hover-and-a-neon-glow-box-shadow-primary-buttons-use-a-filled-gradient-style-secondary-buttons-use-a-transparent-bordered-style",
+      "title": "Create the Hero / Landing section as the default visible view. It must include: a large animated gradient headline (name or title), a subtitle/tagline, and five CTA buttons — one each for CV, Experience, Hobbies, Contact, and Socials. Buttons must have a shine/sweep animation on hover (a light gradient passing left-to-right), lift with scale and translateY on hover, and a neon glow box-shadow. Primary buttons use a filled gradient style; secondary buttons use a transparent bordered style.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-cv-section-displaying-placeholder-content-for-education-degree-institution-year-skills-a-grid-of-tags-badges-work-history-job-title-company-dates-bullet-points-and-certifications-achievements-use-a-glassmorphism-card-container-with-staggered-fade-in-up-animations-for-each-subsection-when-the-section-becomes-visible",
+      "title": "Create a CV section displaying placeholder content for: Education (degree, institution, year), Skills (a grid of tags/badges), Work History (job title, company, dates, bullet points), and Certifications/Achievements. Use a glassmorphism card container with staggered fade-in-up animations for each subsection when the section becomes visible.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-experience-section-displaying-placeholder-work-project-experience-as-interactive-cards-in-a-responsive-grid-auto-fit-minmax-350px-each-card-must-have-a-top-color-bar-that-scales-in-on-hover-scalex-from-0-a-lift-slight-rotatex-transform-on-hover-a-glowing-border-on-hover-and-a-title-company-project-name-date-range-and-description",
+      "title": "Create an Experience section displaying placeholder work/project experience as interactive cards in a responsive grid (auto-fit, minmax 350px). Each card must have: a top color-bar that scales in on hover (scaleX from 0), a lift + slight rotateX transform on hover, a glowing border on hover, and a title, company/project name, date range, and description.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-hobbies-activities-section-displaying-placeholder-hobby-cards-in-a-responsive-grid-each-card-must-include-a-large-emoji-icon-with-a-drop-shadow-glow-a-hobby-name-and-a-short-description-cards-must-have-the-same-interactive-hover-effects-as-experience-cards-lift-color-bar-reveal-glow-border",
+      "title": "Create a Hobbies & Activities section displaying placeholder hobby cards in a responsive grid. Each card must include a large emoji icon with a drop-shadow glow, a hobby name, and a short description. Cards must have the same interactive hover effects as experience cards (lift, color-bar reveal, glow border).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-me-section-with-a-glassmorphism-form-containing-name-email-subject-and-message-fields-and-a-submit-button-form-inputs-must-animate-with-a-focus-border-glow-and-a-subtle-scale-1-02-on-focus-the-submit-button-must-have-the-same-interactive-hover-effect-as-the-hero-cta-buttons-form-submission-should-show-a-success-message-no-backend-integration-required-use-local-state",
+      "title": "Create a Contact Me section with a glassmorphism form containing: Name, Email, Subject, and Message fields, and a submit button. Form inputs must animate with a focus border glow and a subtle scale(1.02) on focus. The submit button must have the same interactive hover effect as the hero CTA buttons. Form submission should show a success message (no backend integration required — use local state).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-socials-section-displaying-placeholder-social-media-links-linkedin-github-twitter-x-instagram-and-email-as-large-circular-icon-buttons-arranged-in-a-centered-flex-row-each-button-must-rotate-360deg-scale-up-and-display-a-neon-glow-on-hover-use-emoji-or-text-icons-as-placeholders-for-social-platform-icons",
+      "title": "Create a Socials section displaying placeholder social media links (LinkedIn, GitHub, Twitter/X, Instagram, and Email) as large circular icon buttons arranged in a centered flex row. Each button must rotate 360deg, scale up, and display a neon glow on hover. Use emoji or text icons as placeholders for social platform icons.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-dark-cyberpunk-inspired-visual-theme-across-the-entire-portfolio-deep-navy-dark-backgrounds-with-animated-shifting-gradient-gradientshift-keyframe-cyan-00f5ff-and-magenta-ff00ff-as-primary-accent-colors-glowing-text-effects-on-headings-frosted-glass-surfaces-rgba-backdrop-filter-blur-for-cards-and-containers-and-consistent-use-of-gradient-text-clips-on-all-section-headings-the-theme-must-be-applied-consistently-on-all-sections-and-be-fully-responsive-down-to-768px",
+      "title": "Apply a cohesive dark cyberpunk-inspired visual theme across the entire portfolio: deep navy/dark backgrounds with animated shifting gradient (gradientShift keyframe), cyan (#00f5ff) and magenta (#ff00ff) as primary accent colors, glowing text effects on headings, frosted-glass surfaces (rgba + backdrop-filter blur) for cards and containers, and consistent use of gradient text clips on all section headings. The theme must be applied consistently on all sections and be fully responsive down to 768px.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Landing/hero page with animated particles, gradient background, and CTA buttons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "CV section with education, skills, and experience details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Experience section with interactive cards",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Hobbies/Activities section with icon cards",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Contact Me section with a form",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Socials section with animated social link icons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Fixed navigation header with smooth section switching (no page reload)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Portfolio Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

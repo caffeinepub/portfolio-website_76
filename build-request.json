@@ -1,0 +1,194 @@
+{
+  "kind": "build_request",
+  "title": "Personal Portfolio Website with Particle Effects & Interactive Navigation",
+  "projectName": "My Portfolio",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement a full-page animated particle system fixed to the background viewport. Generate ~50 small circular particles with randomized positions, sizes (2–6px), animation delays, and durations. Each particle should float upward with a subtle opacity pulse using CSS keyframe animations. Particles must be non-interactive (pointer-events: none) and layered behind all content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "add in a bit more interactive with buttons and slight attractive like the below code, only take the interactiveness and particle effect in consideration"
+        ]
+      },
+      "acceptanceCriteria": [
+        "~50 particles are visible and continuously animating in the background",
+        "Particles do not interfere with click events on buttons or links",
+        "Particles are rendered behind all page content"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a fixed top navigation header with a logo/name on the left and nav links on the right: Home, CV, Experience, Hobbies, Contact, Socials. Nav links should have an animated underline that expands on hover (scaleX from 0 to 1). The header should use a frosted-glass effect (backdrop-filter blur) with a subtle glowing bottom border. Clicking any nav link switches the visible section without a page reload.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want an attractive landing page with buttons on it, to go to my cv, my experience, extra hobbies/activities, contact me, and my socials"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation is fixed to the top on all sections",
+        "Hovering a nav link triggers an expanding underline animation",
+        "Clicking a nav link shows the corresponding section and hides all others",
+        "No page reload occurs during navigation"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create the Hero / Landing section as the default visible view. It must include: a large animated gradient headline (name or title), a subtitle/tagline, and five CTA buttons — one each for CV, Experience, Hobbies, Contact, and Socials. Buttons must have a shine/sweep animation on hover (a light gradient passing left-to-right), lift with scale and translateY on hover, and a neon glow box-shadow. Primary buttons use a filled gradient style; secondary buttons use a transparent bordered style.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "i want an attractive landing page with buttons on it",
+          "it needs to be creative, professional and catchy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is shown by default on page load",
+        "All five CTA buttons are present and navigate to their respective sections",
+        "Buttons animate with shine sweep, lift, and glow on hover",
+        "Headline uses animated gradient text effect"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a CV section displaying placeholder content for: Education (degree, institution, year), Skills (a grid of tags/badges), Work History (job title, company, dates, bullet points), and Certifications/Achievements. Use a glassmorphism card container with staggered fade-in-up animations for each subsection when the section becomes visible.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "to go to my cv"
+        ]
+      },
+      "acceptanceCriteria": [
+        "CV section contains Education, Skills, Work History, and Certifications subsections",
+        "Content enters with staggered fade-in-up animation on section activation",
+        "Glassmorphism card styling with glowing border is applied"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create an Experience section displaying placeholder work/project experience as interactive cards in a responsive grid (auto-fit, minmax 350px). Each card must have: a top color-bar that scales in on hover (scaleX from 0), a lift + slight rotateX transform on hover, a glowing border on hover, and a title, company/project name, date range, and description.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "my experience"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cards are arranged in a responsive grid",
+        "Hovering a card triggers top color-bar reveal, lift transform, and glow effect",
+        "Each card displays title, organization, date, and description"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Hobbies & Activities section displaying placeholder hobby cards in a responsive grid. Each card must include a large emoji icon with a drop-shadow glow, a hobby name, and a short description. Cards must have the same interactive hover effects as experience cards (lift, color-bar reveal, glow border).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "extra hobbies/activities"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hobbies section shows multiple cards with emoji icons",
+        "Cards have hover lift, color-bar, and glow animations",
+        "Section is reachable from the navigation and hero CTA button"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a Contact Me section with a glassmorphism form containing: Name, Email, Subject, and Message fields, and a submit button. Form inputs must animate with a focus border glow and a subtle scale(1.02) on focus. The submit button must have the same interactive hover effect as the hero CTA buttons. Form submission should show a success message (no backend integration required — use local state).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "contact me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form has Name, Email, Subject, and Message fields",
+        "Inputs glow and scale slightly on focus",
+        "Submit button has hover shine and lift animation",
+        "Submitting the form shows a success message without page reload"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a Socials section displaying placeholder social media links (LinkedIn, GitHub, Twitter/X, Instagram, and Email) as large circular icon buttons arranged in a centered flex row. Each button must rotate 360deg, scale up, and display a neon glow on hover. Use emoji or text icons as placeholders for social platform icons.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "my socials"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 5 social icon buttons are displayed",
+        "Hovering triggers 360deg rotation, scale, and glow animation",
+        "Buttons are large (≥70px) and centered on the page"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Apply a cohesive dark cyberpunk-inspired visual theme across the entire portfolio: deep navy/dark backgrounds with animated shifting gradient (gradientShift keyframe), cyan (#00f5ff) and magenta (#ff00ff) as primary accent colors, glowing text effects on headings, frosted-glass surfaces (rgba + backdrop-filter blur) for cards and containers, and consistent use of gradient text clips on all section headings. The theme must be applied consistently on all sections and be fully responsive down to 768px.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "it needs to be creative, professional and catchy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Background animates with a slow gradient shift",
+        "Cyan and magenta accents are used consistently for headings, borders, and highlights",
+        "All section headings use gradient text clip styling",
+        "Layout is responsive and usable on mobile (768px breakpoint)"
+      ]
+    }
+  ],
+  "constraints": [
+    "No backend logic is required — all content is static/placeholder data rendered in frontend state",
+    "Section switching must be handled entirely in React state (no React Router or page reloads)",
+    "Particle animation must not cause performance issues — use CSS animations, not canvas"
+  ],
+  "nonGoals": [
+    "User authentication or login",
+    "Backend data persistence for contact form submissions",
+    "Real social media API integration",
+    "CMS or admin editing interface",
+    "Multi-language support"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract dark cyberpunk background with subtle cyan and magenta circuit-board or data grid patterns, deep navy tones (hero-bg.dim_1920x1080.png)",
+      "Circular professional avatar placeholder silhouette with cyan glowing outline on dark background (avatar-placeholder.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}

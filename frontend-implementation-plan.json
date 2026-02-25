@@ -1,0 +1,240 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Personal Portfolio Website with Particle Effects & Interactive Navigation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement animated particle system fixed to background viewport with ~50 floating particles",
+      "acceptanceCriteria": [
+        "~50 particles are visible and continuously animating in the background",
+        "Particles do not interfere with click events on buttons or links",
+        "Particles are rendered behind all page content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ParticleBackground.tsx",
+          "operation": "create",
+          "description": "Create a ParticleBackground component that renders ~50 circular particles with randomized positions, sizes (2–6px), animation delays, and durations. Each particle floats upward with opacity pulse using CSS keyframe animations. Particles are non-interactive (pointer-events: none) and positioned fixed to cover the viewport. The component generates particles dynamically on mount and applies staggered animation timing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the ParticleBackground component as the first child in the App component tree, ensuring it sits behind all other content. Position it with fixed positioning and z-index below the main content layer."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add CSS keyframe animations for particle floating (translateY from 0 to -100vh) and opacity pulse (0.2 to 1 and back). Define particle base styles with circular shape, absolute positioning, and pointer-events: none to ensure non-interactivity."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build fixed navigation header with animated underline hover effects and section switching",
+      "acceptanceCriteria": [
+        "Navigation is fixed to the top on all sections",
+        "Hovering a nav link triggers an expanding underline animation",
+        "Clicking a nav link shows the corresponding section and hides all others",
+        "No page reload occurs during navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create a Navigation component with a fixed header containing logo/name on the left and nav links (Home, CV, Experience, Hobbies, Contact, Socials) on the right. Each nav link includes an animated underline that expands on hover using scaleX transform (0 to 1). Apply frosted-glass effect with backdrop-filter blur and a glowing bottom border. Accept an activeSection prop and onNavigate callback to handle section switching via onClick handlers on each link."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add state management for activeSection (default 'home'). Import and render the Navigation component, passing activeSection state and a setActiveSection handler. Wire the navigation clicks to update activeSection state, which controls which section component is rendered below."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add keyframe and transition styles for nav link underline expansion (scaleX transform with transform-origin left). Define frosted-glass styling (backdrop-filter: blur, semi-transparent background) and glowing border effect for the header using box-shadow with cyan accent color."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Hero section with animated gradient headline and five interactive CTA buttons",
+      "acceptanceCriteria": [
+        "Hero section is shown by default on page load",
+        "All five CTA buttons are present and navigate to their respective sections",
+        "Buttons animate with shine sweep, lift, and glow on hover",
+        "Headline uses animated gradient text effect"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a HeroSection component displaying a large animated gradient headline (name/title), a subtitle/tagline, and five CTA buttons (CV, Experience, Hobbies, Contact, Socials). Buttons have shine/sweep hover animation (light gradient passing left-to-right), lift with scale and translateY, and neon glow box-shadow. Use primary filled gradient style for main buttons and secondary bordered transparent style for others. Accept an onNavigate callback prop to trigger section changes when buttons are clicked. Reference the generated hero background image at frontend/public/assets/generated/hero-bg.dim_1920x1080.png as a background layer. Reference the avatar placeholder at frontend/public/assets/generated/avatar-placeholder.dim_400x400.png if displaying a profile image."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import HeroSection and conditionally render it when activeSection equals 'home'. Pass the setActiveSection handler as the onNavigate prop so CTA button clicks update the active section state."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add keyframe animations for gradient text (background-clip: text with animated background-position), shine sweep effect (pseudo-element with gradient moving left-to-right on hover), button lift transforms (scale + translateY), and neon glow box-shadow. Define gradient and bordered button base styles with smooth transitions."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create CV section with Education, Skills, Work History, and Certifications using glassmorphism cards",
+      "acceptanceCriteria": [
+        "CV section contains Education, Skills, Work History, and Certifications subsections",
+        "Content enters with staggered fade-in-up animation on section activation",
+        "Glassmorphism card styling with glowing border is applied"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CVSection.tsx",
+          "operation": "create",
+          "description": "Create a CVSection component that displays placeholder CV content in subsections: Education (degree, institution, year), Skills (grid of tags/badges), Work History (job title, company, dates, bullet points), and Certifications/Achievements. Wrap content in a glassmorphism card container with staggered fade-in-up animations triggered when the section becomes visible. Use CSS animation delays to stagger each subsection's entrance."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import CVSection and conditionally render it when activeSection equals 'cv'. Ensure the section is hidden when activeSection is any other value."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add glassmorphism card styles (backdrop-filter blur, semi-transparent background, glowing border with cyan/magenta gradient). Define fade-in-up keyframe animation (opacity 0 to 1, translateY 20px to 0) and apply staggered animation-delay values to subsection elements."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Experience section with interactive project/work cards in responsive grid",
+      "acceptanceCriteria": [
+        "Cards are arranged in a responsive grid",
+        "Hovering a card triggers top color-bar reveal, lift transform, and glow effect",
+        "Each card displays title, organization, date, and description"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ExperienceSection.tsx",
+          "operation": "create",
+          "description": "Create an ExperienceSection component displaying placeholder work/project experience as interactive cards in a responsive CSS grid (auto-fit, minmax 350px). Each card includes a top color-bar that scales in on hover (scaleX from 0), lift + slight rotateX transform on hover, glowing border on hover, and content fields: title, company/project name, date range, and description. Use glassmorphism card styling consistent with CV section."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import ExperienceSection and conditionally render it when activeSection equals 'experience'."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add responsive grid layout styles (grid-template-columns with auto-fit and minmax). Define hover animations for experience cards: top color-bar scaleX reveal, lift transform with slight rotateX perspective, and glowing border using box-shadow transition with cyan/magenta gradient."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Hobbies section with emoji icon cards and interactive hover effects",
+      "acceptanceCriteria": [
+        "Hobbies section shows multiple cards with emoji icons",
+        "Cards have hover lift, color-bar, and glow animations",
+        "Section is reachable from the navigation and hero CTA button"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HobbiesSection.tsx",
+          "operation": "create",
+          "description": "Create a HobbiesSection component displaying placeholder hobby cards in a responsive grid. Each card includes a large emoji icon with drop-shadow glow, a hobby name, and a short description. Apply the same interactive hover effects as experience cards: lift transform, top color-bar reveal with scaleX, and glow border on hover. Use glassmorphism card styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import HobbiesSection and conditionally render it when activeSection equals 'hobbies'."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Reuse existing card hover animation styles (lift, color-bar, glow). Add emoji icon styling with drop-shadow filter to create a glow effect around the emoji characters."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create Contact Me section with animated glassmorphism form and local success message",
+      "acceptanceCriteria": [
+        "Contact form has Name, Email, Subject, and Message fields",
+        "Inputs glow and scale slightly on focus",
+        "Submit button has hover shine and lift animation",
+        "Submitting the form shows a success message without page reload"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create a ContactSection component with a glassmorphism form containing Name, Email, Subject, and Message input fields, and a submit button. Form inputs animate with focus border glow and subtle scale(1.02) on focus. Submit button uses the same hover effects as hero CTA buttons (shine sweep, lift, glow). Handle form submission with local state (useState) to display a success message without backend integration. Clear form fields after submission."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import ContactSection and conditionally render it when activeSection equals 'contact'."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add input focus styles with glowing border (box-shadow with cyan accent) and scale transform. Apply glassmorphism styling to form container. Reuse button shine sweep and lift animation styles defined for hero CTA buttons."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Socials section with large circular icon buttons and 360deg rotation hover animation",
+      "acceptanceCriteria": [
+        "At least 5 social icon buttons are displayed",
+        "Hovering triggers 360deg rotation, scale, and glow animation",
+        "Buttons are large (≥70px) and centered on the page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SocialsSection.tsx",
+          "operation": "create",
+          "description": "Create a SocialsSection component displaying placeholder social media links (LinkedIn, GitHub, Twitter/X, Instagram, Email) as large circular icon buttons (≥70px) in a centered flex row. Each button rotates 360deg, scales up, and displays neon glow on hover. Use emoji or text as placeholder icons for each social platform."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import SocialsSection and conditionally render it when activeSection equals 'socials'."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add circular button base styles (border-radius 50%, large size ≥70px). Define hover animation with 360deg rotation (transform: rotate(360deg)), scale transform, and neon glow box-shadow with cyan/magenta gradient. Use smooth transitions for all hover effects."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Apply cohesive dark cyberpunk theme with animated gradient background and responsive layout",
+      "acceptanceCriteria": [
+        "Background animates with a slow gradient shift",
+        "Cyan and magenta accents are used consistently for headings, borders, and highlights",
+        "All section headings use gradient text clip styling",
+        "Layout is responsive and usable on mobile (768px breakpoint)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Apply a cohesive dark cyberpunk visual theme: deep navy/dark backgrounds with animated shifting gradient (gradientShift keyframe animation on body or root element), cyan (#00f5ff) and magenta (#ff00ff) as primary accent colors throughout. Add glowing text effects on all section headings using text-shadow. Define gradient text clip utility classes for section headings (background-clip: text with gradient background). Ensure frosted-glass styling (rgba + backdrop-filter blur) is consistently applied to cards and containers. Add responsive breakpoints at 768px to adjust layout, font sizes, and spacing for mobile devices. Reference the generated hero background image at frontend/public/assets/generated/hero-bg.dim_1920x1080.png for use in the hero section or global background layer."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme with custom cyan (#00f5ff) and magenta (#ff00ff) color values. Add custom animation utilities for gradientShift if needed. Configure responsive breakpoints to match the 768px mobile constraint. Add backdrop-blur and backdrop-filter utilities if not already present."
+        }
+      ]
+    }
+  ]
+}

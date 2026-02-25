@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Root application component managing active section state, rendering the particle background, navigation, all page sections conditionally, and the footer with attribution.",
+  "frontend/src/components/ParticleBackground.tsx": "Renders 50 animated floating particles with randomized positions, sizes, delays, and durations using CSS keyframe animations; fixed behind all content and non-interactive.",
+  "frontend/src/components/Navigation.tsx": "Fixed top navigation header with frosted-glass effect, animated gradient logo, hover-underline nav links, active section highlighting, and a responsive mobile hamburger menu.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero landing section with avatar, animated gradient headline, subtitle, and five CTA buttons (CV, Experience, Hobbies, Contact, Socials) with shine/lift/glow hover effects.",
+  "frontend/src/components/CVSection.tsx": "CV page section displaying Education, Skills badges, Work History, and Certifications in a glassmorphism card with staggered fade-in-up animations.",
+  "frontend/src/components/ExperienceSection.tsx": "Experience section showing six work/project cards in a responsive grid with top color-bar reveal, lift transform, and glow border on hover.",
+  "frontend/src/components/HobbiesSection.tsx": "Hobbies & Activities section displaying eight hobby cards with large emoji icons, glow effects, and the same interactive hover animations as experience cards.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with an info sidebar and a glassmorphism form (Name, Email, Subject, Message) with focus glow effects and a local-state success message on submission.",
+  "frontend/src/components/SocialsSection.tsx": "Socials section displaying six platform links (LinkedIn, GitHub, X, Instagram, YouTube, Email) as large circular icon cards with 360° rotation and neon glow on hover.",
+  "frontend/src/index.css": "Complete dark cyberpunk design system with OKLCH color tokens, Space Grotesk/Orbitron fonts, animated gradient background, particle styles, glassmorphism cards, all component styles, and responsive mobile breakpoints.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Space Grotesk and Orbitron font families, custom cyan/magenta color tokens, portfolio-specific box shadows, and gradient animation keyframes."
+}

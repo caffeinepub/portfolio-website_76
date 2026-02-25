@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Minimal Motoko backend actor with no methods or state defined.",
+  "feature_evidence.json": "Feature evidence report mapping implemented portfolio features (particle system, navigation, hero section, etc.) to their source files, components, and test IDs with confidence ratings.",
+  "frontend-file-summaries.txt": "JSON map of frontend source file paths to one-sentence descriptions of each file's purpose and functionality.",
+  "frontend/index.css": "Tailwind CSS base file defining OKLCH-based CSS custom property tokens for light and dark themes including colors, borders, and sidebar variables.",
+  "frontend/index.html": "Minimal HTML entry point that mounts the React app into a root div and loads the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component managing active section state, rendering the particle background, navigation, conditionally displayed page sections, and a footer with attribution.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with an info sidebar and a glassmorphism form (Name, Email, Subject, Message) that simulates async submission and shows a success state.",
+  "frontend/src/components/CVSection.tsx": "CV section component displaying Education, Skills badges, Work History, and Certifications inside a glassmorphism card with staggered animations.",
+  "frontend/src/components/ExperienceSection.tsx": "Experience section rendering six work/project cards in a responsive grid, each with an icon, metadata, description, and tag badges.",
+  "frontend/src/components/HeroSection.tsx": "Renders the portfolio hero section with a background image, avatar, tagline, and a grid of CTA buttons that navigate to different sections of the app.",
+  "frontend/src/components/HobbiesSection.tsx": "Displays a grid of hobby cards, each with an icon, name, and description, representing personal interests and activities.",
+  "frontend/src/components/Navigation.tsx": "Renders a responsive navigation header with desktop link list and a mobile hamburger menu, highlighting the active section.",
+  "frontend/src/components/ParticleBackground.tsx": "Imperatively creates and animates 50 floating particle DOM elements inside a container div for a decorative background effect.",
+  "frontend/src/components/SocialsSection.tsx": "Displays a grid of social media link cards (LinkedIn, GitHub, X, Instagram, YouTube, Email) with icons and a direct email CTA button.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, and invalidates dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and hook, managing AuthClient creation, login, logout, and identity persistence across page reloads.",
+  "frontend/src/index.css": "Defines global CSS design tokens, keyframe animations, and utility styles for a dark cyberpunk theme using Tailwind and custom CSS variables.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration for the portfolio frontend, extending the default theme with custom fonts (Space Grotesk, Orbitron), oklch-based color tokens (cyan, magenta, sidebar, chart), custom shadows, border radii, and keyframe animations for gradients, glows, and accordions.",
+  "project_state.json": "Tracks the current state of the personal portfolio project at schema version 3, documenting the architecture (single-page JS section-toggling app with particle effects and dark cyan/magenta theme), existing implemented features, known issues, and image requirements."
+}

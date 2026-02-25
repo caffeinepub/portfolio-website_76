@@ -1,0 +1,184 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-a-full-page-animated-particle-system-fixed-to-the-background-viewport-generate-50-small-circular-particles-with-randomized-positions-sizes-2-6px-animation-delays-and-durations-each-particle-should-float-upward-with-a-subtle-opacity-pulse-using-css-keyframe-animations-particles-must-be-non-interactive-pointer-events-none-and-layered-behind-all-content",
+      "featureTitle": "Implement a full-page animated particle system fixed to the background viewport. Generate ~50 small circular particles with randomized positions, sizes (2–6px), animation delays, and durations. Each particle should float upward with a subtle opacity pulse using CSS keyframe animations. Particles must be non-interactive (pointer-events: none) and layered behind all content.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ParticleBackground.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-fixed-top-navigation-header-with-a-logo-name-on-the-left-and-nav-links-on-the-right-home-cv-experience-hobbies-contact-socials-nav-links-should-have-an-animated-underline-that-expands-on-hover-scalex-from-0-to-1-the-header-should-use-a-frosted-glass-effect-backdrop-filter-blur-with-a-subtle-glowing-bottom-border-clicking-any-nav-link-switches-the-visible-section-without-a-page-reload",
+      "featureTitle": "Build a fixed top navigation header with a logo/name on the left and nav links on the right: Home, CV, Experience, Hobbies, Contact, Socials. Nav links should have an animated underline that expands on hover (scaleX from 0 to 1). The header should use a frosted-glass effect (backdrop-filter blur) with a subtle glowing bottom border. Clicking any nav link switches the visible section without a page reload.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-the-hero-landing-section-as-the-default-visible-view-it-must-include-a-large-animated-gradient-headline-name-or-title-a-subtitle-tagline-and-five-cta-buttons-one-each-for-cv-experience-hobbies-contact-and-socials-buttons-must-have-a-shine-sweep-animation-on-hover-a-light-gradient-passing-left-to-right-lift-with-scale-and-translatey-on-hover-and-a-neon-glow-box-shadow-primary-buttons-use-a-filled-gradient-style-secondary-buttons-use-a-transparent-bordered-style",
+      "featureTitle": "Create the Hero / Landing section as the default visible view. It must include: a large animated gradient headline (name or title), a subtitle/tagline, and five CTA buttons — one each for CV, Experience, Hobbies, Contact, and Socials. Buttons must have a shine/sweep animation on hover (a light gradient passing left-to-right), lift with scale and translateY on hover, and a neon glow box-shadow. Primary buttons use a filled gradient style; secondary buttons use a transparent bordered style.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-cv-section-displaying-placeholder-content-for-education-degree-institution-year-skills-a-grid-of-tags-badges-work-history-job-title-company-dates-bullet-points-and-certifications-achievements-use-a-glassmorphism-card-container-with-staggered-fade-in-up-animations-for-each-subsection-when-the-section-becomes-visible",
+      "featureTitle": "Create a CV section displaying placeholder content for: Education (degree, institution, year), Skills (a grid of tags/badges), Work History (job title, company, dates, bullet points), and Certifications/Achievements. Use a glassmorphism card container with staggered fade-in-up animations for each subsection when the section becomes visible.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CVSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-experience-section-displaying-placeholder-work-project-experience-as-interactive-cards-in-a-responsive-grid-auto-fit-minmax-350px-each-card-must-have-a-top-color-bar-that-scales-in-on-hover-scalex-from-0-a-lift-slight-rotatex-transform-on-hover-a-glowing-border-on-hover-and-a-title-company-project-name-date-range-and-description",
+      "featureTitle": "Create an Experience section displaying placeholder work/project experience as interactive cards in a responsive grid (auto-fit, minmax 350px). Each card must have: a top color-bar that scales in on hover (scaleX from 0), a lift + slight rotateX transform on hover, a glowing border on hover, and a title, company/project name, date range, and description.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ExperienceSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-hobbies-activities-section-displaying-placeholder-hobby-cards-in-a-responsive-grid-each-card-must-include-a-large-emoji-icon-with-a-drop-shadow-glow-a-hobby-name-and-a-short-description-cards-must-have-the-same-interactive-hover-effects-as-experience-cards-lift-color-bar-reveal-glow-border",
+      "featureTitle": "Create a Hobbies & Activities section displaying placeholder hobby cards in a responsive grid. Each card must include a large emoji icon with a drop-shadow glow, a hobby name, and a short description. Cards must have the same interactive hover effects as experience cards (lift, color-bar reveal, glow border).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/HobbiesSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-me-section-with-a-glassmorphism-form-containing-name-email-subject-and-message-fields-and-a-submit-button-form-inputs-must-animate-with-a-focus-border-glow-and-a-subtle-scale-1-02-on-focus-the-submit-button-must-have-the-same-interactive-hover-effect-as-the-hero-cta-buttons-form-submission-should-show-a-success-message-no-backend-integration-required-use-local-state",
+      "featureTitle": "Create a Contact Me section with a glassmorphism form containing: Name, Email, Subject, and Message fields, and a submit button. Form inputs must animate with a focus border glow and a subtle scale(1.02) on focus. The submit button must have the same interactive hover effect as the hero CTA buttons. Form submission should show a success message (no backend integration required — use local state).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ContactSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-socials-section-displaying-placeholder-social-media-links-linkedin-github-twitter-x-instagram-and-email-as-large-circular-icon-buttons-arranged-in-a-centered-flex-row-each-button-must-rotate-360deg-scale-up-and-display-a-neon-glow-on-hover-use-emoji-or-text-icons-as-placeholders-for-social-platform-icons",
+      "featureTitle": "Create a Socials section displaying placeholder social media links (LinkedIn, GitHub, Twitter/X, Instagram, and Email) as large circular icon buttons arranged in a centered flex row. Each button must rotate 360deg, scale up, and display a neon glow on hover. Use emoji or text icons as placeholders for social platform icons.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/SocialsSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-dark-cyberpunk-inspired-visual-theme-across-the-entire-portfolio-deep-navy-dark-backgrounds-with-animated-shifting-gradient-gradientshift-keyframe-cyan-00f5ff-and-magenta-ff00ff-as-primary-accent-colors-glowing-text-effects-on-headings-frosted-glass-surfaces-rgba-backdrop-filter-blur-for-cards-and-containers-and-consistent-use-of-gradient-text-clips-on-all-section-headings-the-theme-must-be-applied-consistently-on-all-sections-and-be-fully-responsive-down-to-768px",
+      "featureTitle": "Apply a cohesive dark cyberpunk-inspired visual theme across the entire portfolio: deep navy/dark backgrounds with animated shifting gradient (gradientShift keyframe), cyan (#00f5ff) and magenta (#ff00ff) as primary accent colors, glowing text effects on headings, frosted-glass surfaces (rgba + backdrop-filter blur) for cards and containers, and consistent use of gradient text clips on all section headings. The theme must be applied consistently on all sections and be fully responsive down to 768px.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
